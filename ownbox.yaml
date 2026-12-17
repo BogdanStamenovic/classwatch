@@ -13,3 +13,8 @@ install:
     linux: [./install.sh remove]
 command:
   linux: .venv/bin/classwatch
+
+dependencies:
+  - curl
+  - python
+  - uv
